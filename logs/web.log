@@ -1,0 +1,1838 @@
+===== web start 2026-12-04T16:10:15+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 105ms
+✓ Running next.config.ts took 26ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:15+03:00, restart in 5s =====
+===== web start 2026-12-04T16:10:20+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:20+03:00, restart in 5s =====
+===== web start 2026-12-04T16:10:25+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:26+03:00, restart in 5s =====
+===== web start 2026-12-04T16:10:31+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:31+03:00, restart in 5s =====
+===== web start 2026-12-04T16:10:36+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 87ms
+✓ Running next.config.ts took 28ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:36+03:00, restart in 5s =====
+===== web start 2026-12-04T16:10:41+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 87ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:41+03:00, restart in 5s =====
+===== web start 2026-12-04T16:10:46+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:47+03:00, restart in 5s =====
+===== web start 2026-12-04T16:10:52+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 92ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:52+03:00, restart in 5s =====
+===== web start 2026-12-04T16:10:57+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 97ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:10:57+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:02+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 89ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:02+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:07+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 83ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:08+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:13+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:13+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:18+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:18+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:23+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 87ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:23+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:28+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:29+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:34+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:34+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:39+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:39+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:44+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:44+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:49+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:50+03:00, restart in 5s =====
+===== web start 2026-12-04T16:11:55+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:11:55+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:00+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 87ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:00+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:05+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:06+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:11+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 87ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:11+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:16+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:16+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:21+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:21+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:26+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:27+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:32+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:32+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:37+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:37+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:42+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 93ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:42+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:47+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:48+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:53+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 87ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:53+03:00, restart in 5s =====
+===== web start 2026-12-04T16:12:58+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:12:58+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:03+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:03+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:08+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 88ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:09+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:14+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 83ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:14+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:19+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:19+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:24+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 88ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:24+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:29+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 87ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:30+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:35+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:35+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:40+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:40+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:45+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:45+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:50+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:51+03:00, restart in 5s =====
+===== web start 2026-12-04T16:13:56+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:13:56+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:01+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 26ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:01+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:06+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 88ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:06+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:11+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:12+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:17+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:17+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:19+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:20+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:25+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 89ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:25+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:30+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 88ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:30+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:35+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:36+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:41+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:41+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:46+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 88ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:46+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:51+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:51+03:00, restart in 5s =====
+===== web start 2026-12-04T16:14:56+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:14:57+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:02+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 86ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:15:02+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:07+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:15:07+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:12+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 89ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:15:12+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:17+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:15:18+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:23+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 23ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:15:23+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:28+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 85ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:15:28+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:33+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 24ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:15:33+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:38+03:00 =====
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 84ms
+✓ Running next.config.ts took 25ms
+Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id
+    at ignore-listed frames
+===== web exit 0 at 2026-12-04T16:15:39+03:00, restart in 5s =====
+===== web start 2026-12-04T16:15:43+03:00 =====
+mode: development (next dev) — нет .next/BUILD_ID
+
+> dev
+> next dev -H 127.0.0.1
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env.local
+✓ Ready in 254ms
+✓ Running next.config.ts took 24ms
+
+⚠ Slow filesystem detected. The benchmark took 230ms. If /home/rovelin/Traiding_Bots/bybit-microcap-trading-bot/.next/dev is a network drive, consider moving it to a local folder.
+See more: https://nextjs.org/docs/app/guides/local-development
+⨯ The directory at "/home/rovelin/Traiding_Bots/bybit-microcap-trading-bot/.next/dev" was deleted.
+
+Deleting this directory removes caches and will cause slower performance.
+
+Deleting this directory while Next.js is running can lead to undefined behavior. Restarting the server to recover...
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env.local
+✓ Ready in 194ms
+✓ Running next.config.ts took 25ms
+
+===== web start 2026-12-04T16:16:11+03:00 =====
+mode: development (next dev) — нет .next/BUILD_ID
+
+> dev
+> next dev -H 127.0.0.1
+
+⚠ Port 3000 is in use by an unknown process, using available port 3001 instead.
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+- Environments: .env.local
+✓ Ready in 377ms
+✓ Running next.config.ts took 25ms
+⨯ Another next dev server is already running.
+
+- Local:        http://127.0.0.1:3000
+- PID:          12873
+- Dir:          /home/rovelin/Traiding_Bots/bybit-microcap-trading-bot
+- Log:          .next/dev/logs/next-development.log
+
+You can access the existing server at http://127.0.0.1:3000,
+or run kill 12873 to stop it and start a new one.
+[?25h
+===== web exit 0 at 2026-12-04T16:16:13+03:00, restart in 5s =====
+===== web start 2026-12-04T16:16:18+03:00 =====
+mode: development (next dev) — нет .next/BUILD_ID
+
+> dev
+> next dev -H 127.0.0.1
+
+⚠ Port 3000 is in use by an unknown process, using available port 3001 instead.
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+- Environments: .env.local
+✓ Ready in 367ms
+✓ Running next.config.ts took 24ms
+⨯ Another next dev server is already running.
+
+- Local:        http://127.0.0.1:3000
+- PID:          12873
+- Dir:          /home/rovelin/Traiding_Bots/bybit-microcap-trading-bot
+- Log:          .next/dev/logs/next-development.log
+
+You can access the existing server at http://127.0.0.1:3000,
+or run kill 12873 to stop it and start a new one.
+[?25h
+===== web exit 0 at 2026-12-04T16:16:19+03:00, restart in 5s =====
+===== web start 2026-12-04T16:16:24+03:00 =====
+mode: development (next dev) — нет .next/BUILD_ID
+
+> dev
+> next dev -H 127.0.0.1
+
+⚠ Port 3000 is in use by an unknown process, using available port 3001 instead.
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+- Environments: .env.local
+✓ Ready in 358ms
+✓ Running next.config.ts took 24ms
+⨯ Another next dev server is already running.
+
+- Local:        http://127.0.0.1:3000
+- PID:          12873
+- Dir:          /home/rovelin/Traiding_Bots/bybit-microcap-trading-bot
+- Log:          .next/dev/logs/next-development.log
+
+You can access the existing server at http://127.0.0.1:3000,
+or run kill 12873 to stop it and start a new one.
+[?25h
+===== web exit 0 at 2026-12-04T16:16:26+03:00, restart in 5s =====
+===== web start 2026-12-04T16:16:31+03:00 =====
+mode: development (next dev) — нет .next/BUILD_ID
+
+> dev
+> next dev -H 127.0.0.1
+
+⚠ Port 3000 is in use by an unknown process, using available port 3001 instead.
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+- Environments: .env.local
+✓ Ready in 354ms
+✓ Running next.config.ts took 25ms
+⨯ Another next dev server is already running.
+
+- Local:        http://127.0.0.1:3000
+- PID:          12873
+- Dir:          /home/rovelin/Traiding_Bots/bybit-microcap-trading-bot
+- Log:          .next/dev/logs/next-development.log
+
+You can access the existing server at http://127.0.0.1:3000,
+or run kill 12873 to stop it and start a new one.
+[?25h
+===== web exit 0 at 2026-12-04T16:16:32+03:00, restart in 5s =====
+===== web start 2026-12-04T16:16:37+03:00 =====
+mode: development (next dev) — нет .next/BUILD_ID
+
+> dev
+> next dev -H 127.0.0.1
+
+⚠ Port 3000 is in use by an unknown process, using available port 3001 instead.
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+- Environments: .env.local
+✓ Ready in 366ms
+✓ Running next.config.ts took 25ms
+⨯ Another next dev server is already running.
+
+- Local:        http://127.0.0.1:3000
+- PID:          12873
+- Dir:          /home/rovelin/Traiding_Bots/bybit-microcap-trading-bot
+- Log:          .next/dev/logs/next-development.log
+
+You can access the existing server at http://127.0.0.1:3000,
+or run kill 12873 to stop it and start a new one.
+[?25h
+===== web exit 0 at 2026-12-04T16:16:39+03:00, restart in 5s =====
+===== web start 2026-12-04T16:16:44+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:16:44+03:00, restart in 5s =====
+===== web start 2026-12-04T16:16:49+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:16:49+03:00, restart in 5s =====
+===== web start 2026-12-04T16:16:54+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:16:55+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:00+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:00+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:05+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:05+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:10+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:10+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:15+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:15+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:20+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:21+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:26+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:26+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:31+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:31+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:36+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:36+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:41+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:42+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:47+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:47+03:00, restart in 5s =====
+===== web start 2026-12-04T16:17:52+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:52+03:00, restart in 5s =====
+ GET /settings 200 in 351ms (next.js: 138ms, application-code: 213ms)
+===== web start 2026-12-04T16:17:57+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:17:57+03:00, restart in 5s =====
+===== web start 2026-12-04T16:18:02+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:18:03+03:00, restart in 5s =====
+===== web start 2026-12-04T16:18:08+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:18:08+03:00, restart in 5s =====
+===== web start 2026-12-04T16:18:13+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:18:13+03:00, restart in 5s =====
+===== web start 2026-12-04T16:18:18+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:18:18+03:00, restart in 5s =====
+===== web start 2026-12-04T16:18:23+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3000
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+===== web exit 0 at 2026-12-04T16:18:23+03:00, restart in 5s =====
+ GET / 200 in 85ms (next.js: 16ms, application-code: 69ms)
+ GET / 200 in 48ms (next.js: 1.2ms, application-code: 47ms)
+ GET /trades 200 in 48ms (next.js: 13ms, application-code: 35ms)
+ GET /trades?s=closed 200 in 34ms (next.js: 1.4ms, application-code: 33ms)
+ GET / 200 in 48ms (next.js: 1.2ms, application-code: 46ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 53ms (next.js: 1.4ms, application-code: 51ms)
+ GET / 200 in 43ms (next.js: 1.1ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 47ms (next.js: 0.8ms, application-code: 47ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 35ms (next.js: 0.8ms, application-code: 35ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 50ms (next.js: 0.7ms, application-code: 49ms)
+ GET / 200 in 46ms (next.js: 0.9ms, application-code: 45ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 1.4ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 55ms (next.js: 0.8ms, application-code: 55ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 43ms (next.js: 1.0ms, application-code: 42ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 52ms (next.js: 0.8ms, application-code: 52ms)
+ GET / 200 in 48ms (next.js: 1.0ms, application-code: 47ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 52ms (next.js: 1.0ms, application-code: 51ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 39ms)
+ GET / 200 in 52ms (next.js: 0.7ms, application-code: 51ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 52ms (next.js: 1.0ms, application-code: 51ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 44ms (next.js: 0.7ms, application-code: 44ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 1.0ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 38ms (next.js: 0.8ms, application-code: 37ms)
+ GET / 200 in 51ms (next.js: 0.7ms, application-code: 50ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 42ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 41ms (next.js: 1.2ms, application-code: 40ms)
+ GET / 200 in 51ms (next.js: 0.8ms, application-code: 50ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 53ms (next.js: 0.8ms, application-code: 52ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 1.0ms, application-code: 41ms)
+ GET / 200 in 35ms (next.js: 1.2ms, application-code: 33ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 52ms (next.js: 0.8ms, application-code: 51ms)
+ GET / 200 in 51ms (next.js: 0.9ms, application-code: 50ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 45ms (next.js: 1.3ms, application-code: 43ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 44ms (next.js: 0.7ms, application-code: 43ms)
+ GET / 200 in 52ms (next.js: 0.7ms, application-code: 51ms)
+ GET / 200 in 57ms (next.js: 1.0ms, application-code: 56ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 45ms)
+ GET / 200 in 46ms (next.js: 0.9ms, application-code: 45ms)
+ GET / 200 in 39ms (next.js: 1.0ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 50ms (next.js: 0.9ms, application-code: 49ms)
+ GET / 200 in 47ms (next.js: 0.8ms, application-code: 46ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 45ms (next.js: 1.0ms, application-code: 44ms)
+ GET / 200 in 43ms (next.js: 1.4ms, application-code: 42ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 51ms (next.js: 0.8ms, application-code: 50ms)
+ GET / 200 in 46ms (next.js: 0.9ms, application-code: 45ms)
+ GET / 200 in 43ms (next.js: 0.7ms, application-code: 42ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 1.0ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 52ms (next.js: 1.2ms, application-code: 51ms)
+ GET / 200 in 46ms (next.js: 1.2ms, application-code: 45ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 1.0ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 51ms (next.js: 0.8ms, application-code: 51ms)
+ GET / 200 in 46ms (next.js: 0.9ms, application-code: 45ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 49ms (next.js: 0.8ms, application-code: 48ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 53ms (next.js: 0.7ms, application-code: 53ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 43ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 53ms (next.js: 0.7ms, application-code: 53ms)
+ GET / 200 in 50ms (next.js: 0.8ms, application-code: 50ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 47ms (next.js: 0.7ms, application-code: 46ms)
+ GET / 200 in 43ms (next.js: 1.0ms, application-code: 42ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 43ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 50ms (next.js: 0.9ms, application-code: 50ms)
+ GET / 200 in 53ms (next.js: 1.2ms, application-code: 51ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 53ms (next.js: 0.7ms, application-code: 52ms)
+ GET / 200 in 46ms (next.js: 0.9ms, application-code: 45ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 43ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 51ms (next.js: 0.7ms, application-code: 51ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 53ms (next.js: 0.7ms, application-code: 52ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 46ms (next.js: 1.8ms, application-code: 44ms)
+ GET / 200 in 44ms (next.js: 0.7ms, application-code: 43ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 50ms (next.js: 0.8ms, application-code: 49ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 1.1ms, application-code: 39ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 43ms (next.js: 0.7ms, application-code: 42ms)
+ GET / 200 in 38ms (next.js: 0.8ms, application-code: 37ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 49ms (next.js: 0.7ms, application-code: 48ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 50ms (next.js: 0.8ms, application-code: 49ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 49ms (next.js: 0.7ms, application-code: 48ms)
+ GET / 200 in 46ms (next.js: 1.1ms, application-code: 45ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 53ms (next.js: 0.7ms, application-code: 52ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 39ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 54ms (next.js: 0.7ms, application-code: 53ms)
+ GET / 200 in 49ms (next.js: 0.8ms, application-code: 48ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 38ms (next.js: 0.9ms, application-code: 37ms)
+ GET / 200 in 43ms (next.js: 0.7ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 1.0ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 50ms (next.js: 0.8ms, application-code: 49ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 42ms (next.js: 1.0ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 49ms (next.js: 0.7ms, application-code: 48ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 42ms (next.js: 1.0ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 37ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 51ms (next.js: 0.7ms, application-code: 50ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 38ms (next.js: 0.9ms, application-code: 37ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 49ms (next.js: 0.8ms, application-code: 48ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 38ms (next.js: 0.8ms, application-code: 37ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 39ms)
+ GET / 200 in 50ms (next.js: 0.7ms, application-code: 49ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 43ms (next.js: 1.1ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 38ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 53ms (next.js: 0.9ms, application-code: 52ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 42ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 47ms (next.js: 0.8ms, application-code: 46ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 39ms)
+ GET / 200 in 54ms (next.js: 0.7ms, application-code: 53ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 44ms (next.js: 0.7ms, application-code: 44ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 38ms (next.js: 0.9ms, application-code: 37ms)
+ GET / 200 in 38ms (next.js: 0.8ms, application-code: 37ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 50ms (next.js: 0.8ms, application-code: 49ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 44ms (next.js: 0.7ms, application-code: 43ms)
+ GET / 200 in 44ms (next.js: 0.7ms, application-code: 44ms)
+ GET / 200 in 34ms (next.js: 0.7ms, application-code: 33ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 42ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 37ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 37ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 52ms (next.js: 0.7ms, application-code: 51ms)
+ GET / 200 in 48ms (next.js: 1.3ms, application-code: 46ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 43ms (next.js: 0.7ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 37ms (next.js: 0.7ms, application-code: 36ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 1.0ms, application-code: 38ms)
+ GET / 200 in 37ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 51ms (next.js: 0.8ms, application-code: 50ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 50ms (next.js: 1.2ms, application-code: 48ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 37ms (next.js: 0.7ms, application-code: 36ms)
+ GET / 200 in 50ms (next.js: 0.8ms, application-code: 49ms)
+ GET / 200 in 46ms (next.js: 0.9ms, application-code: 45ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 45ms (next.js: 1.0ms, application-code: 44ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 39ms)
+ GET / 200 in 60ms (next.js: 1.2ms, application-code: 59ms)
+ GET / 200 in 32ms (next.js: 0.7ms, application-code: 32ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 47ms (next.js: 0.7ms, application-code: 46ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 41ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.9ms, application-code: 38ms)
+ GET / 200 in 39ms (next.js: 0.8ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 39ms)
+ GET / 200 in 50ms (next.js: 0.9ms, application-code: 49ms)
+ GET / 200 in 44ms (next.js: 1.1ms, application-code: 43ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 39ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 40ms (next.js: 1.0ms, application-code: 39ms)
+ GET / 200 in 40ms (next.js: 1.1ms, application-code: 39ms)
+ GET / 200 in 49ms (next.js: 1.1ms, application-code: 48ms)
+ GET / 200 in 47ms (next.js: 1.3ms, application-code: 46ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 42ms (next.js: 1.5ms, application-code: 41ms)
+ GET / 200 in 51ms (next.js: 0.7ms, application-code: 51ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 37ms (next.js: 0.7ms, application-code: 36ms)
+ GET / 200 in 38ms (next.js: 0.7ms, application-code: 37ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 56ms (next.js: 0.9ms, application-code: 55ms)
+ GET / 200 in 47ms (next.js: 0.8ms, application-code: 46ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 45ms)
+ GET / 200 in 43ms (next.js: 0.7ms, application-code: 42ms)
+ GET / 200 in 47ms (next.js: 1.1ms, application-code: 46ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 43ms (next.js: 1.1ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 1.2ms, application-code: 41ms)
+ GET / 200 in 41ms (next.js: 1.0ms, application-code: 41ms)
+ GET / 200 in 54ms (next.js: 1.0ms, application-code: 53ms)
+ GET / 200 in 50ms (next.js: 1.6ms, application-code: 48ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 170ms (next.js: 5ms, application-code: 165ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 44ms (next.js: 1.1ms, application-code: 43ms)
+ GET / 200 in 51ms (next.js: 1.1ms, application-code: 50ms)
+ GET / 200 in 40ms (next.js: 0.9ms, application-code: 39ms)
+ GET / 200 in 50ms (next.js: 1.2ms, application-code: 49ms)
+ GET / 200 in 54ms (next.js: 0.9ms, application-code: 53ms)
+ GET / 200 in 53ms (next.js: 0.9ms, application-code: 52ms)
+ GET / 200 in 43ms (next.js: 1.2ms, application-code: 42ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 47ms (next.js: 1.2ms, application-code: 46ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 41ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 48ms (next.js: 1.3ms, application-code: 46ms)
+ GET / 200 in 46ms (next.js: 0.9ms, application-code: 46ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 47ms (next.js: 1.2ms, application-code: 46ms)
+ GET / 200 in 40ms (next.js: 1.0ms, application-code: 39ms)
+ GET / 200 in 55ms (next.js: 0.9ms, application-code: 54ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 43ms)
+ GET / 200 in 53ms (next.js: 1.5ms, application-code: 52ms)
+ GET / 200 in 45ms (next.js: 1.3ms, application-code: 44ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 43ms)
+ GET / 200 in 48ms (next.js: 0.9ms, application-code: 47ms)
+ GET / 200 in 44ms (next.js: 1.3ms, application-code: 42ms)
+ GET / 200 in 43ms (next.js: 1.0ms, application-code: 42ms)
+ GET / 200 in 47ms (next.js: 1.3ms, application-code: 45ms)
+ GET / 200 in 55ms (next.js: 0.8ms, application-code: 55ms)
+ GET / 200 in 51ms (next.js: 1.4ms, application-code: 50ms)
+ GET / 200 in 44ms (next.js: 1.0ms, application-code: 43ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 47ms (next.js: 1.3ms, application-code: 45ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 44ms (next.js: 1.2ms, application-code: 43ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 58ms (next.js: 1.2ms, application-code: 57ms)
+ GET / 200 in 52ms (next.js: 1.2ms, application-code: 51ms)
+ GET / 200 in 45ms (next.js: 1.2ms, application-code: 44ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 46ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 45ms (next.js: 1.2ms, application-code: 44ms)
+ GET / 200 in 46ms (next.js: 1.4ms, application-code: 45ms)
+ GET / 200 in 43ms (next.js: 1.2ms, application-code: 41ms)
+ GET / 200 in 44ms (next.js: 1.0ms, application-code: 43ms)
+ GET / 200 in 57ms (next.js: 0.8ms, application-code: 56ms)
+ GET / 200 in 48ms (next.js: 1.2ms, application-code: 47ms)
+ GET / 200 in 41ms (next.js: 0.9ms, application-code: 40ms)
+ GET / 200 in 43ms (next.js: 1.2ms, application-code: 42ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 52ms (next.js: 1.2ms, application-code: 51ms)
+ GET / 200 in 45ms (next.js: 1.1ms, application-code: 44ms)
+ GET / 200 in 46ms (next.js: 1.2ms, application-code: 45ms)
+ GET / 200 in 40ms (next.js: 1.0ms, application-code: 39ms)
+ GET / 200 in 54ms (next.js: 1.2ms, application-code: 53ms)
+ GET / 200 in 48ms (next.js: 1.5ms, application-code: 47ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 43ms)
+ GET / 200 in 52ms (next.js: 0.8ms, application-code: 51ms)
+ GET / 200 in 46ms (next.js: 1.1ms, application-code: 45ms)
+ GET / 200 in 47ms (next.js: 0.8ms, application-code: 46ms)
+ GET / 200 in 46ms (next.js: 1.0ms, application-code: 45ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 54ms (next.js: 1.0ms, application-code: 53ms)
+ GET / 200 in 55ms (next.js: 1.1ms, application-code: 54ms)
+ GET / 200 in 78ms (next.js: 1.3ms, application-code: 77ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 43ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 43ms (next.js: 0.9ms, application-code: 42ms)
+ GET / 200 in 49ms (next.js: 1.5ms, application-code: 48ms)
+ GET / 200 in 44ms (next.js: 1.2ms, application-code: 43ms)
+ GET / 200 in 43ms (next.js: 1.0ms, application-code: 42ms)
+ GET / 200 in 47ms (next.js: 1.4ms, application-code: 46ms)
+ GET / 200 in 61ms (next.js: 0.9ms, application-code: 61ms)
+ GET / 200 in 48ms (next.js: 1.3ms, application-code: 47ms)
+ GET / 200 in 48ms (next.js: 1.0ms, application-code: 47ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 43ms)
+ GET / 200 in 43ms (next.js: 1.2ms, application-code: 42ms)
+ GET / 200 in 52ms (next.js: 0.8ms, application-code: 51ms)
+ GET / 200 in 41ms (next.js: 1.0ms, application-code: 40ms)
+ GET / 200 in 43ms (next.js: 1.1ms, application-code: 42ms)
+ GET / 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET / 200 in 45ms (next.js: 0.9ms, application-code: 44ms)
+ GET / 200 in 48ms (next.js: 0.9ms, application-code: 47ms)
+ GET / 200 in 43ms (next.js: 1.0ms, application-code: 42ms)
+ GET / 200 in 45ms (next.js: 1.2ms, application-code: 44ms)
+ GET / 200 in 49ms (next.js: 1.0ms, application-code: 48ms)
+ GET / 200 in 44ms (next.js: 0.9ms, application-code: 43ms)
+ GET / 200 in 48ms (next.js: 1.1ms, application-code: 47ms)
+ GET / 200 in 48ms (next.js: 1.2ms, application-code: 47ms)
+ GET / 200 in 42ms (next.js: 0.8ms, application-code: 41ms)
+ GET / 200 in 61ms (next.js: 1.0ms, application-code: 60ms)
+ GET / 200 in 48ms (next.js: 0.9ms, application-code: 47ms)
+ GET / 200 in 45ms (next.js: 1.3ms, application-code: 44ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 49ms (next.js: 1.0ms, application-code: 48ms)
+ GET / 200 in 43ms (next.js: 1.0ms, application-code: 42ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 45ms)
+ GET / 200 in 41ms (next.js: 1.1ms, application-code: 40ms)
+ GET / 200 in 39ms (next.js: 0.7ms, application-code: 38ms)
+ GET / 200 in 57ms (next.js: 0.9ms, application-code: 56ms)
+ GET / 200 in 51ms (next.js: 1.3ms, application-code: 50ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 46ms (next.js: 1.2ms, application-code: 45ms)
+ GET / 200 in 50ms (next.js: 1.1ms, application-code: 49ms)
+ GET / 200 in 47ms (next.js: 1.1ms, application-code: 46ms)
+ GET / 200 in 46ms (next.js: 1.2ms, application-code: 45ms)
+ GET / 200 in 42ms (next.js: 0.7ms, application-code: 41ms)
+ GET / 200 in 40ms (next.js: 0.8ms, application-code: 40ms)
+ GET / 200 in 49ms (next.js: 1.5ms, application-code: 48ms)
+ GET / 200 in 46ms (next.js: 1.0ms, application-code: 45ms)
+ GET / 200 in 44ms (next.js: 0.8ms, application-code: 44ms)
+ GET / 200 in 42ms (next.js: 0.9ms, application-code: 41ms)
+ GET / 200 in 49ms (next.js: 1.1ms, application-code: 48ms)
+ GET / 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+[?25h
+===== web start 2026-12-05T00:06:36+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 2.1s
+✓ Running next.config.ts took 2.6s
+===== web start 2026-12-05T18:20:17+03:00 =====
+mode: production (next start)
+
+> start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.115:3000
+✓ Ready in 8.0s
+✓ Running next.config.ts took 1488ms
