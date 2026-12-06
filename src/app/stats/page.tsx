@@ -3,7 +3,7 @@ import { db } from "@/db";
 import { trades } from "@/db/schema";
 import { Card, Empty, PageHeader, Stat, td, th } from "@/components/ui";
 import { fmtMoney, fmtPct, pnlColor } from "@/lib/format";
-import { getSettings } from "@/lib/queries";
+import { getSettings, safeQuery } from "@/lib/queries";
 
 export const dynamic = "force-dynamic";
 
@@ -30,7 +30,7 @@ function summarize(list: T[]) {
 
 export default async function StatsPage() {
   const cfg = await getSettings();
-  const closed = await db.select().from(trades).where(eq(trades.status, "closed")).orderBy(asc(trades.closedAt));
+  const closed = await safeQuery(() => db.select().from(trades).where(eq(trades.status, "closed")).orderBy(asc(trades.closedAt)), []);
   const all = summarize(closed);
 
   // кривая капитала и просадка

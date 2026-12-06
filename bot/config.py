@@ -1,4 +1,4 @@
-"""Конфигурация: значения по умолчанию (best_var4) + переопределение из таблицы settings."""
+"""Конфигурация: значения по умолчанию (autotuned_v5: максимум среднего PnL) + переопределение из таблицы settings."""
 import os
 
 DEFAULTS = {
@@ -22,35 +22,35 @@ DEFAULTS = {
     "min_oi_usd": 150_000,
     "blacklist": "BTCUSDT,ETHUSDT,SOLUSDT,XRPUSDT,BNBUSDT,DOGEUSDT,USDCUSDT",
     "whitelist": "",
-    # --- «пережатая толпа» (best_var4) ---
-    "funding_min_pct": 0.04,
-    "funding_strong_pct": 0.25,
-    "oi_change_min_pct": 5.0,
-    "oi_strong_pct": 20.0,
-    "ls_strong_skew": 0.15,
-    "oi_turnover_strong": 0.55,
-    "ext_min_pct": 5.0,
-    "min_score": 68,
+    # --- «пережатая толпа» (autotuned_v5) ---
+    "funding_min_pct": 0.07,
+    "funding_strong_pct": 0.30,
+    "oi_change_min_pct": 10.0,
+    "oi_strong_pct": 24.0,
+    "ls_strong_skew": 0.22,
+    "oi_turnover_strong": 0.65,
+    "ext_min_pct": 6.0,
+    "min_score": 80,
     "watch_score": 45,
-    "require_oi_drop": False,       # True = ждать начала падения OI
-    # --- вход / выход (best_var4) ---
+    "require_oi_drop": True,        # ждать начала падения OI (старт ликвидаций)
+    # --- вход / выход (autotuned_v5) ---
     "allow_long": True,
     "allow_short": True,
-    "max_drop_atr": 2.5,
-    "sl_atr_buffer": 0.6,
-    "min_sl_pct": 2.8,
-    "max_sl_pct": 12.0,
-    "tp1_r": 1.3,
-    "tp2_r": 2.2,
-    "tp3_r": 3.8,
-    "tp1_share": 45,
-    "tp2_share": 35,
-    "signal_ttl_hours": 16,
+    "max_drop_atr": 2.2,
+    "sl_atr_buffer": 0.2,
+    "min_sl_pct": 2.0,
+    "max_sl_pct": 14.0,
+    "tp1_r": 2.2,
+    "tp2_r": 3.8,
+    "tp3_r": 5.8,
+    "tp1_share": 20,
+    "tp2_share": 15,
+    "signal_ttl_hours": 32,
     # --- трейлинг и time-cut ---
     "use_trailing": True,
-    "trail_atr_mult": 1.5,
-    "early_time_exit_hours": 6,
-    "early_time_min_r": 0.4,
+    "trail_atr_mult": 3.9,
+    "early_time_exit_hours": 2,
+    "early_time_min_r": 0.8,
     # --- риск ---
     "deposit_usd": 1000,
     "risk_pct": 1.0,

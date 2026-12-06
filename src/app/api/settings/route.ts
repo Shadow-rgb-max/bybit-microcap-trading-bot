@@ -1,7 +1,7 @@
 import { sql } from "drizzle-orm";
 import { db } from "@/db";
 import { settings } from "@/db/schema";
-import { getSettings } from "@/lib/queries";
+import { getSettings, saveSettingsFallback } from "@/lib/queries";
 import { DEFAULTS } from "@/lib/settings-def";
 
 export const dynamic = "force-dynamic";
@@ -35,9 +35,13 @@ export async function PUT(req: Request) {
   if (Number(next.tp1_share) + Number(next.tp2_share) > 100) {
     return Response.json({ ok: false, error: "Сумма долей TP1 и TP2 не может быть больше 100%" }, { status: 400 });
   }
-  await db
-    .insert(settings)
-    .values({ id: 1, data: next })
-    .onConflictDoUpdate({ target: settings.id, set: { data: next, updatedAt: sql`now()` } });
+  try {
+    await db
+      .insert(settings)
+      .values({ id: 1, data: next })
+      .onConflictDoUpdate({ target: settings.id, set: { data: next, updatedAt: sql`now()` } });
+  } catch {
+    await saveSettingsFallback(next);
+  }
   return Response.json({ ok: true });
 }

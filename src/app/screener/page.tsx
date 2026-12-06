@@ -5,7 +5,7 @@ import { screener } from "@/db/schema";
 import AutoRefresh from "@/components/AutoRefresh";
 import { Card, Empty, PageHeader, ScoreBar, SideBadge, StateBadge, td, th } from "@/components/ui";
 import { ago, fmtPct, fmtPrice, fmtUsd, pnlColor } from "@/lib/format";
-import { getBotState, getSettings } from "@/lib/queries";
+import { getBotState, getSettings, safeQuery } from "@/lib/queries";
 
 export const dynamic = "force-dynamic";
 
@@ -21,7 +21,7 @@ const FILTERS = [
 export default async function ScreenerPage({ searchParams }: { searchParams: Promise<{ f?: string; q?: string }> }) {
   const { f = "all", q = "" } = await searchParams;
   const [all, state, cfg] = await Promise.all([
-    db.select().from(screener).orderBy(desc(screener.score)),
+    safeQuery(() => db.select().from(screener).orderBy(desc(screener.score)), []),
     getBotState(),
     getSettings(),
   ]);
