@@ -131,6 +131,26 @@ def handle_command(cmd, cfg):
         pool.refresh("tg", token=cfg["telegram_token"])
         pool.refresh("bybit")
         heartbeat("running", "прокси обновлены")
+    elif cmd == "autotune":
+        heartbeat("scanning", "идёт автонастройка параметров (бэктест)…")
+        db.log("info", "Запущена автонастройка оптимальных параметров (макс. средний PnL)")
+        from autotune import run_autotune_pipeline
+        rep = run_autotune_pipeline(
+            source="auto",
+            days=30,
+            max_symbols=20,
+            trials=240,
+            min_trades=25,
+            with_robustness=False,
+            apply_db=True,
+            bybit=bybit,
+            cfg=cfg,
+            log=lambda m: db.log("info", m),
+        )
+        s = rep["optimal"]["full"]
+        msg = f"автонастройка ок: ср. PnL {s['avg_pnl_usdt']:+.2f}$ ({s['trades']} сд., WR {s['winrate']:.1f}%)"
+        db.log("info", f"Автонастройка завершена и применена: {msg}")
+        heartbeat("running", msg)
 
 
 def main():

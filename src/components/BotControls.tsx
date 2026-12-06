@@ -65,6 +65,9 @@ export default function BotControls({ online, enabled }: Props) {
         <button className={btn} disabled={busy !== null || !online} onClick={() => call("px", "/api/command", { command: "refresh_proxies" })}>
           Обновить прокси
         </button>
+        <button className={btn} disabled={busy !== null || !online} onClick={() => call("tune", "/api/command", { command: "autotune" })}>
+          Автонастройка
+        </button>
         <button className={btn} disabled={busy !== null} onClick={toggle}>
           {enabled ? "⏸ Пауза" : "▶ Возобновить"}
         </button>

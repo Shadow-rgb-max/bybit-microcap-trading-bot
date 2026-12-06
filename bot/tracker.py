@@ -56,7 +56,8 @@ def _update_one(db, bybit, tg, cfg, t, prices):
     if risk_dist <= 0:
         risk_dist = abs(entry) * 0.028
 
-    kl = bybit.klines(t["symbol"], "1", 90)
+    need_bars = min(1000, max(90, int(max(0, now_ms - base_ms) // 60_000) + 35))
+    kl = bybit.klines(t["symbol"], "1", need_bars)
     seq = [(c[0], c[2], c[3], c[4]) for c in kl if c[0] > base_ms and c[0] + 60_000 <= now_ms]
     if price:
         seq.append((None, price, price, price))
@@ -71,18 +72,7 @@ def _update_one(db, bybit, tg, cfg, t, prices):
         if ts:
             last_ms = ts
 
-        # --- ATR-трейлинг после TP1 ---
-        if use_trail and tp_hit >= 1 and rem > 1e-6 and atr_1m > 0 and cl:
-            if side == "LONG":
-                new_sl = cl - trail_mult * atr_1m
-                if new_sl > sl:
-                    sl = new_sl
-            else:
-                new_sl = cl + trail_mult * atr_1m
-                if new_sl < sl:
-                    sl = new_sl
-
-        # стоп (в т.ч. трейлинг)
+        # стоп (в т.ч. трейлинг, рассчитанный по закрытым предыдущим свечам)
         if _hit_sl(side, sl, hi, lo):
             real += rem * pct_move(side, entry, sl)
             if tp_hit == 0:
@@ -124,6 +114,17 @@ def _update_one(db, bybit, tg, cfg, t, prices):
         if closed_at:
             break
 
+        # --- ATR-трейлинг после TP1 (по закрытию свечи — действует со следующего шага) ---
+        if use_trail and tp_hit >= 1 and rem > 1e-6 and atr_1m > 0 and cl:
+            if side == "LONG":
+                new_sl = cl - trail_mult * atr_1m
+                if new_sl > sl:
+                    sl = new_sl
+            else:
+                new_sl = cl + trail_mult * atr_1m
+                if new_sl < sl:
+                    sl = new_sl
+
     # --- time-cut: нет прогресса за N часов ---
     early_h = float(cfg.get("early_time_exit_hours", 0) or 0)
     early_min_r = float(cfg.get("early_time_min_r", 0) or 0)
@@ -147,15 +148,19 @@ def _update_one(db, bybit, tg, cfg, t, prices):
         exit_price, reason = closed_at
         net = real - cfg["fee_pct"]
         pnl_usdt = net / 100 * t["size_usdt"]
-        db.x("""UPDATE trades SET status='closed', sl=%s, tp_hit=%s, remaining=0, realized_pct=%s, exit_price=%s,
-                pnl_pct=%s, pnl_usdt=%s, close_reason=%s, closed_at=now(), last_check_ms=%s WHERE id=%s""",
-             (sl, tp_hit, real, exit_price, net, pnl_usdt, reason, last_ms, t["id"]))
-        if cfg["notify_updates"]:
-            icon = "🏁" if net > 0 else "🛑"
-            msg = "\n".join(events + [f"{icon} <b>#{t['symbol']} {side}</b> закрыт: {reason}",
-                                      f"Результат: <b>{net:+.2f}%</b> позиции ({pnl_usdt:+.2f}$)"])
-            tg.send(msg)
-        db.log("info", f"Сделка #{t['id']} {t['symbol']} закрыта: {reason} {net:+.2f}%")
+        updated = db.q(
+            """UPDATE trades SET status='closed', sl=%s, tp_hit=%s, remaining=0, realized_pct=%s, exit_price=%s,
+               pnl_pct=%s, pnl_usdt=%s, close_reason=%s, closed_at=now(), last_check_ms=%s
+               WHERE id=%s AND status='open' RETURNING id""",
+            (sl, tp_hit, real, exit_price, net, pnl_usdt, reason, last_ms, t["id"]),
+        )
+        if updated:
+            if cfg["notify_updates"]:
+                icon = "🏁" if net > 0 else "🛑"
+                msg = "\n".join(events + [f"{icon} <b>#{t['symbol']} {side}</b> закрыт: {reason}",
+                                          f"Результат: <b>{net:+.2f}%</b> позиции ({pnl_usdt:+.2f}$)"])
+                tg.send(msg)
+            db.log("info", f"Сделка #{t['id']} {t['symbol']} закрыта: {reason} {net:+.2f}%")
     elif tp_hit != t["tp_hit"] or last_ms != t["last_check_ms"] or abs(sl - t["sl"]) > 1e-12:
         db.x("UPDATE trades SET sl=%s, tp_hit=%s, remaining=%s, realized_pct=%s, last_check_ms=%s WHERE id=%s",
              (sl, tp_hit, rem, real, last_ms, t["id"]))
