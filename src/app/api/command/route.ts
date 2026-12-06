@@ -4,7 +4,7 @@ import { botState } from "@/db/schema";
 
 export const dynamic = "force-dynamic";
 
-const ALLOWED = ["scan_now", "test_telegram", "refresh_proxies"];
+const ALLOWED = ["scan_now", "test_telegram", "refresh_proxies", "autotune"];
 
 export async function POST(req: Request) {
   const body = (await req.json().catch(() => ({}))) as { command?: string };

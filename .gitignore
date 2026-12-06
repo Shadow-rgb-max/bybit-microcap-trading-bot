@@ -1,2 +1,8 @@
 node_modules
 .next
+__pycache__/
+*.pyc
+.pytest_cache/
+tsconfig.tsbuildinfo
+bot/data/
+

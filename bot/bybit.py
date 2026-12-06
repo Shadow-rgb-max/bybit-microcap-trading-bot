@@ -98,3 +98,115 @@ class Bybit:
         out = [[int(x[0]), float(x[1]), float(x[2]), float(x[3]), float(x[4]), float(x[5])] for x in res["list"]]
         out.reverse()
         return out
+
+    def klines_history(self, symbol, interval="15", start_ms=None, end_ms=None, max_bars=3000):
+        """Пагинированная выгрузка исторических свечей в хронологическом порядке."""
+        by_ts = {}
+        cur_end = int(end_ms) if end_ms else int(time.time() * 1000)
+        step_limit = 1000
+        while len(by_ts) < max_bars:
+            params = {"category": "linear", "symbol": symbol, "interval": str(interval), "limit": step_limit, "end": cur_end}
+            if start_ms:
+                params["start"] = int(start_ms)
+            res = self.get("/v5/market/kline", params)
+            lst = res.get("list") or []
+            if not lst:
+                break
+            oldest = None
+            for x in lst:
+                ts = int(x[0])
+                # x[6] = turnover (quote volume USD) в Bybit v5
+                turnover = float(x[6]) if len(x) > 6 else float(x[5]) * float(x[4])
+                by_ts[ts] = [ts, float(x[1]), float(x[2]), float(x[3]), float(x[4]), float(x[5]), turnover]
+                if oldest is None or ts < oldest:
+                    oldest = ts
+            if len(lst) < step_limit or oldest is None:
+                break
+            if start_ms and oldest <= int(start_ms):
+                break
+            cur_end = oldest - 1
+        out = [by_ts[k] for k in sorted(by_ts)]
+        return out[-max_bars:]
+
+    def open_interest_history(self, symbol, interval="15min", start_ms=None, end_ms=None, max_points=3000):
+        """Пагинированная история Open Interest: список (ts_ms, oi) в хронологическом порядке."""
+        by_ts = {}
+        cur_end = int(end_ms) if end_ms else int(time.time() * 1000)
+        cursor = None
+        while len(by_ts) < max_points:
+            params = {"category": "linear", "symbol": symbol, "intervalTime": interval, "limit": 200, "endTime": cur_end}
+            if start_ms:
+                params["startTime"] = int(start_ms)
+            if cursor:
+                params["cursor"] = cursor
+            res = self.get("/v5/market/open-interest", params)
+            lst = res.get("list") or []
+            if not lst:
+                break
+            oldest = None
+            for x in lst:
+                ts = int(x["timestamp"])
+                by_ts[ts] = float(x["openInterest"])
+                if oldest is None or ts < oldest:
+                    oldest = ts
+            next_cursor = res.get("nextPageCursor")
+            if next_cursor and next_cursor != cursor:
+                cursor = next_cursor
+            elif oldest and len(lst) >= 200:
+                cursor = None
+                cur_end = oldest - 1
+            else:
+                break
+            if start_ms and oldest and oldest <= int(start_ms):
+                break
+        return [(ts, by_ts[ts]) for ts in sorted(by_ts)][-max_points:]
+
+    def funding_history(self, symbol, start_ms=None, end_ms=None, max_points=500):
+        """Пагинированная история ставок финансирования: список (ts_ms, rate_pct) по возрастанию времени."""
+        by_ts = {}
+        cur_end = int(end_ms) if end_ms else int(time.time() * 1000)
+        while len(by_ts) < max_points:
+            params = {"category": "linear", "symbol": symbol, "limit": 200, "endTime": cur_end}
+            if start_ms:
+                params["startTime"] = int(start_ms)
+            res = self.get("/v5/market/funding/history", params)
+            lst = res.get("list") or []
+            if not lst:
+                break
+            oldest = None
+            for x in lst:
+                ts = int(x["fundingRateTimestamp"])
+                by_ts[ts] = float(x["fundingRate"]) * 100.0
+                if oldest is None or ts < oldest:
+                    oldest = ts
+            if len(lst) < 200 or oldest is None:
+                break
+            if start_ms and oldest <= int(start_ms):
+                break
+            cur_end = oldest - 1
+        return [(ts, by_ts[ts]) for ts in sorted(by_ts)][-max_points:]
+
+    def ls_ratio_history(self, symbol, period="1h", start_ms=None, end_ms=None, max_points=1000):
+        """История соотношения buy/sell аккаунтов: список (ts_ms, buy_ratio) по возрастанию времени."""
+        by_ts = {}
+        cursor = None
+        while len(by_ts) < max_points:
+            params = {"category": "linear", "symbol": symbol, "period": period, "limit": 500}
+            if start_ms:
+                params["startTime"] = int(start_ms)
+            if end_ms:
+                params["endTime"] = int(end_ms)
+            if cursor:
+                params["cursor"] = cursor
+            res = self.get("/v5/market/account-ratio", params)
+            lst = res.get("list") or []
+            if not lst:
+                break
+            for x in lst:
+                ts = int(x["timestamp"])
+                by_ts[ts] = float(x["buyRatio"])
+            next_cursor = res.get("nextPageCursor")
+            if not next_cursor or next_cursor == cursor or len(lst) < 500:
+                break
+            cursor = next_cursor
+        return [(ts, by_ts[ts]) for ts in sorted(by_ts)][-max_points:]
