@@ -2,9 +2,15 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import BacktestView, { type BacktestReport } from "@/components/BacktestView";
 import { GROUPS, type Settings, type SettingKey } from "@/lib/settings-def";
 
-export default function SettingsForm({ initial }: { initial: Settings }) {
+type Props = {
+  initial: Settings;
+  initialReport?: BacktestReport | null;
+};
+
+export default function SettingsForm({ initial, initialReport = null }: Props) {
   const router = useRouter();
   const [values, setValues] = useState<Record<string, string | number | boolean>>({ ...initial });
   const [saving, setSaving] = useState(false);
@@ -14,14 +20,14 @@ export default function SettingsForm({ initial }: { initial: Settings }) {
     setValues((p) => ({ ...p, [key]: v }));
   }
 
-  async function save() {
+  async function savePayload(nextValues: Record<string, string | number | boolean>) {
     setSaving(true);
     setStatus(null);
     try {
       const res = await fetch("/api/settings", {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
+        body: JSON.stringify(nextValues),
       });
       const j = await res.json().catch(() => ({}));
       if (res.ok) {
@@ -29,11 +35,27 @@ export default function SettingsForm({ initial }: { initial: Settings }) {
         router.refresh();
       } else {
         setStatus({ ok: false, text: j.error || "Ошибка сохранения" });
+        throw new Error(j.error || "Ошибка сохранения");
       }
-    } catch {
-      setStatus({ ok: false, text: "Ошибка сети" });
+    } catch (err) {
+      if (!(err instanceof Error && err.message)) {
+        setStatus({ ok: false, text: "Ошибка сети" });
+      }
+      throw err;
     } finally {
       setSaving(false);
+    }
+  }
+
+  async function save() {
+    await savePayload(values).catch(() => {});
+  }
+
+  async function handleApplyTunedParams(tunedParams: Record<string, number | boolean>, saveToDb: boolean) {
+    const nextValues = { ...values, ...tunedParams };
+    setValues(nextValues);
+    if (saveToDb) {
+      await savePayload(nextValues);
     }
   }
 
@@ -53,6 +75,8 @@ export default function SettingsForm({ initial }: { initial: Settings }) {
 
   return (
     <div className="space-y-6">
+      <BacktestView initial={initialReport} onApplyParams={handleApplyTunedParams} />
+
       {GROUPS.map((g) => (
         <section key={g.title} className="rounded-xl border border-slate-800 bg-slate-900/60 p-5">
           <h2 className="text-base font-semibold text-slate-100">{g.title}</h2>

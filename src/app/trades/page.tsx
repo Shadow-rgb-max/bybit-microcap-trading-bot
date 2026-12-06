@@ -5,6 +5,7 @@ import { screener, trades } from "@/db/schema";
 import AutoRefresh from "@/components/AutoRefresh";
 import { Card, Empty, PageHeader, SideBadge, td, th } from "@/components/ui";
 import { fmtDate, fmtMoney, fmtPct, fmtPrice, pnlColor } from "@/lib/format";
+import { safeQuery } from "@/lib/queries";
 
 export const dynamic = "force-dynamic";
 
@@ -12,10 +13,12 @@ export default async function TradesPage({ searchParams }: { searchParams: Promi
   const { s = "open" } = await searchParams;
   const status = s === "closed" ? "closed" : s === "all" ? "all" : "open";
   const base = db.select().from(trades);
-  const rows = await (status === "all" ? base : base.where(eq(trades.status, status)))
-    .orderBy(desc(trades.openedAt))
-    .limit(300);
-  const prices = new Map((await db.select({ s: screener.symbol, p: screener.price }).from(screener)).map((r) => [r.s, r.p]));
+  const rows = await safeQuery(
+    () => (status === "all" ? base : base.where(eq(trades.status, status))).orderBy(desc(trades.openedAt)).limit(300),
+    [],
+  );
+  const priceRows = await safeQuery(() => db.select({ s: screener.symbol, p: screener.price }).from(screener), []);
+  const prices = new Map(priceRows.map((r) => [r.s, r.p]));
 
   const tabs = [
     { k: "open", l: "Открытые" },

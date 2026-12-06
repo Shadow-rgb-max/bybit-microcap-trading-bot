@@ -8,7 +8,6 @@ const ITEMS = [
   { href: "/screener", label: "Скринер", icon: "◎" },
   { href: "/trades", label: "Сделки", icon: "⇄" },
   { href: "/stats", label: "Статистика", icon: "▤" },
-  { href: "/backtest", label: "Бэктест", icon: "◈" },
   { href: "/info", label: "Инфо", icon: "ⓘ" },
   { href: "/settings", label: "Настройки", icon: "⚙" },
 ];

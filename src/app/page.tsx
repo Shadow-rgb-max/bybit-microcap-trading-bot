@@ -5,7 +5,7 @@ import AutoRefresh from "@/components/AutoRefresh";
 import BotControls from "@/components/BotControls";
 import { Card, Empty, PageHeader, ScoreBar, SideBadge, Stat, StateBadge, td, th } from "@/components/ui";
 import { ago, fmtDate, fmtMoney, fmtPct, fmtPrice, pnlColor } from "@/lib/format";
-import { botOnline, getBotState, getSettings } from "@/lib/queries";
+import { botOnline, getBotState, getSettings, safeQuery } from "@/lib/queries";
 
 export const dynamic = "force-dynamic";
 
@@ -22,26 +22,35 @@ export default async function HomePage() {
   const [state, cfg] = await Promise.all([getBotState(), getSettings()]);
   const online = botOnline(state);
 
-  const open = await db.select().from(trades).where(eq(trades.status, "open")).orderBy(desc(trades.openedAt));
-  const recent = await db.select().from(trades).orderBy(desc(trades.openedAt)).limit(8);
-  const top = await db.select().from(screener).orderBy(desc(screener.score)).limit(6);
-  const logs = await db.select().from(botLogs).orderBy(desc(botLogs.id)).limit(10);
-  const prices = new Map((await db.select({ s: screener.symbol, p: screener.price }).from(screener)).map((r) => [r.s, r.p]));
+  const open = await safeQuery(() => db.select().from(trades).where(eq(trades.status, "open")).orderBy(desc(trades.openedAt)), []);
+  const recent = await safeQuery(() => db.select().from(trades).orderBy(desc(trades.openedAt)).limit(8), []);
+  const top = await safeQuery(() => db.select().from(screener).orderBy(desc(screener.score)).limit(6), []);
+  const logs = await safeQuery(() => db.select().from(botLogs).orderBy(desc(botLogs.id)).limit(10), []);
+  const priceRows = await safeQuery(() => db.select({ s: screener.symbol, p: screener.price }).from(screener), []);
+  const prices = new Map(priceRows.map((r) => [r.s, r.p]));
 
   const dayStart = new Date();
   dayStart.setHours(dayStart.getHours() - 24);
-  const [agg] = await db
-    .select({
-      total: sql<number>`coalesce(sum(${trades.pnlUsdt}),0)::float`,
-      n: sql<number>`count(*)::int`,
-      wins: sql<number>`count(*) filter (where ${trades.pnlUsdt} > 0)::int`,
-    })
-    .from(trades)
-    .where(eq(trades.status, "closed"));
-  const [day] = await db
-    .select({ pnl: sql<number>`coalesce(sum(${trades.pnlUsdt}),0)::float`, n: sql<number>`count(*)::int` })
-    .from(trades)
-    .where(sql`${trades.status} = 'closed' and ${trades.closedAt} >= ${dayStart}`);
+  const [agg] = await safeQuery(
+    () =>
+      db
+        .select({
+          total: sql<number>`coalesce(sum(${trades.pnlUsdt}),0)::float`,
+          n: sql<number>`count(*)::int`,
+          wins: sql<number>`count(*) filter (where ${trades.pnlUsdt} > 0)::int`,
+        })
+        .from(trades)
+        .where(eq(trades.status, "closed")),
+    [{ total: 0, n: 0, wins: 0 }],
+  );
+  const [day] = await safeQuery(
+    () =>
+      db
+        .select({ pnl: sql<number>`coalesce(sum(${trades.pnlUsdt}),0)::float`, n: sql<number>`count(*)::int` })
+        .from(trades)
+        .where(sql`${trades.status} = 'closed' and ${trades.closedAt} >= ${dayStart}`),
+    [{ pnl: 0, n: 0 }],
+  );
 
   const status = online ? (state?.status ?? "running") : "offline";
   const dot = !online ? "bg-slate-600" : state?.status === "error" ? "bg-rose-500" : state?.status === "paused" ? "bg-amber-400" : "bg-emerald-400";

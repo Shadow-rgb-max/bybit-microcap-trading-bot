@@ -5,4 +5,5 @@ __pycache__/
 .pytest_cache/
 tsconfig.tsbuildinfo
 bot/data/
+bot/settings_override.json
 
