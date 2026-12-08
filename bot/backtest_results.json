@@ -5202,7 +5202,53 @@
         "opened_at": "2026-12-05T12:15:00+00:00",
         "closed_at": "2026-12-05T18:45:00+00:00"
       }
-    ]
+    ],
+    "by_regime": {
+      "favorable": {
+        "label": "Здоровая ротация (рабочий рынок)",
+        "trades": 102,
+        "winrate": 66.67,
+        "avg_pnl_usdt": 6.1916,
+        "stderr_pnl_usdt": 1.0497,
+        "total_pnl_usdt": 631.54,
+        "profit_factor": 4.072,
+        "sl_rate_pct": 12.7,
+        "median_hold_hours": 4.0
+      },
+      "cold": {
+        "label": "Холодный рынок (мало плеча)",
+        "trades": 7,
+        "winrate": 100.0,
+        "avg_pnl_usdt": 5.56,
+        "stderr_pnl_usdt": 2.1463,
+        "total_pnl_usdt": 38.92,
+        "profit_factor": 99.0,
+        "sl_rate_pct": 0.0,
+        "median_hold_hours": 4.0
+      },
+      "choppy": {
+        "label": "Боковой распил (вялый импульс)",
+        "trades": 37,
+        "winrate": 54.05,
+        "avg_pnl_usdt": 0.7465,
+        "stderr_pnl_usdt": 1.8262,
+        "total_pnl_usdt": 27.62,
+        "profit_factor": 1.157,
+        "sl_rate_pct": 43.2,
+        "median_hold_hours": 3.5
+      },
+      "squeeze_hazard": {
+        "label": "Параболические сквизы и турбулентность",
+        "trades": 23,
+        "winrate": 69.57,
+        "avg_pnl_usdt": 5.5683,
+        "stderr_pnl_usdt": 2.0839,
+        "total_pnl_usdt": 128.07,
+        "profit_factor": 3.774,
+        "sl_rate_pct": 13.0,
+        "median_hold_hours": 4.0
+      }
+    }
   },
   "presets": {
     "v1_initial": {

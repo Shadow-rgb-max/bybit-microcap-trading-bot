@@ -13,6 +13,7 @@ from autotune import BEST_VAR4_PARAMS, PRESETS, AutoTuner, _build_strict_three_w
 from backtest import PreindexedDataset, merge_cfg, run_backtest
 from config import DEFAULTS
 from market_data import generate_calibrated_dataset
+from regime import classify_preindexed_bar, classify_screener_rows, summarize_trades_by_regime
 import tracker
 
 
@@ -308,3 +309,45 @@ def test_python_and_ts_defaults_in_sync():
             assert (raw == "true") == py_val, f"Mismatch for {k}: {raw} vs {py_val}"
         else:
             assert abs(float(raw) - float(py_val)) < 1e-9, f"Mismatch for {k}: {raw} vs {py_val}"
+
+
+def test_market_regime_classifier_and_breakdown():
+    """Проверяет классификацию рыночных режимов без заглядывания вперёд и разбивку сделок бэктеста."""
+    assert classify_screener_rows([], DEFAULTS) is None
+
+    # 1. Холодный рынок (< 8% перегруженных монет)
+    cold_rows = [
+        {"symbol": f"C{i}USDT", "change24h": 0.8, "funding": 0.005, "oiChange4h": 1.0, "change4h": 0.5, "oiChange1h": 0.1, "deep": True}
+        for i in range(20)
+    ]
+    cold_snap = classify_screener_rows(cold_rows, DEFAULTS)
+    assert cold_snap["overall_code"] == "cold"
+    assert cold_snap["crowding"]["code"] == "cold"
+
+    # 2. Фаза сквизов и высокой турбулентности
+    squeeze_rows = [
+        {
+            "symbol": f"S{i}USDT",
+            "change24h": 14.0 if i % 2 == 0 else -9.5,
+            "funding": 0.18 if i < 6 else 0.01,
+            "oiChange4h": 18.0 if i < 6 else 2.0,
+            "change4h": 8.5 if i < 6 else 1.5,
+            "oiChange1h": 2.5,
+            "deep": True,
+        }
+        for i in range(20)
+    ]
+    sq_snap = classify_screener_rows(squeeze_rows, DEFAULTS)
+    assert sq_snap["overall_code"] == "squeeze_hazard"
+    assert sq_snap["volatility"]["code"] == "high"
+
+    # 3. Разбивка реального бэктеста по режимам сходится по числу сделок 1-в-1
+    ds = generate_calibrated_dataset(days=24, n_symbols=14, seed=101)
+    pre = PreindexedDataset(ds)
+    cfg = merge_cfg(DEFAULTS)
+    res = run_backtest(pre, cfg, include_details=True)
+    by_reg = summarize_trades_by_regime(pre, res["trades"], cfg)
+    total_counted = sum(v["trades"] for v in by_reg.values())
+    assert total_counted == len(res["trades"])
+    assert classify_preindexed_bar(pre, pre.timeline[-1], cfg) is not None
+

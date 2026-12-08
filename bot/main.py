@@ -13,6 +13,7 @@ from bybit import Bybit
 from db import DB
 from notifier import Telegram, signal_text
 from proxy import ProxyPool
+from regime import classify_screener_rows
 from strategy import analyze, passes_universe, position_size, ticker_view
 from tracker import update_trades
 
@@ -116,9 +117,11 @@ def scan_once(cfg):
         opened += 1
 
     ms = int((time.time() - t0) * 1000)
+    reg = classify_screener_rows(results, cfg)
+    reg_tag = f" · режим: {reg['overall_label']}" if reg else ""
     db.state(last_scan_at=now, scanned=len(rows), candidates=len(cand), scan_ms=ms)
-    heartbeat("running", f"скан ок: {len(rows)} микрокапов, {len(cand)} в глубоком анализе, {opened} новых сигналов")
-    db.log("info", f"Скан: микрокапов {len(rows)}, глубоко {len(cand)}, сигналов {opened}, {ms} мс")
+    heartbeat("running", f"скан ок: {len(rows)} микрокапов, {len(cand)} глубоко, {opened} сигналов{reg_tag}")
+    db.log("info", f"Скан: микрокапов {len(rows)}, глубоко {len(cand)}, сигналов {opened}, {ms} мс{reg_tag}")
 
 
 def handle_command(cmd, cfg):
