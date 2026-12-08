@@ -1,4 +1,4 @@
-"""Автотесты движка бэктеста, трекера сопровождения и модуля автонастройки параметров."""
+"""Автотесты честного движка бэктеста, трекера сопровождения и Purged Walk-Forward автонастройки."""
 import copy
 import os
 import re
@@ -9,7 +9,7 @@ BOT_DIR = os.path.dirname(HERE)
 if BOT_DIR not in sys.path:
     sys.path.insert(0, BOT_DIR)
 
-from autotune import BEST_VAR4_PARAMS, PRESETS, AutoTuner, sanitize_params
+from autotune import BEST_VAR4_PARAMS, PRESETS, AutoTuner, _build_strict_three_way_splits, sanitize_params
 from backtest import PreindexedDataset, merge_cfg, run_backtest
 from config import DEFAULTS
 from market_data import generate_calibrated_dataset
@@ -74,11 +74,11 @@ def test_tracker_no_intrabar_trailing_lookahead():
         "symbol": "TESTUSDT",
         "side": "LONG",
         "entry": 100.0,
-        "sl": 96.0,
+        "sl": 100.0,
         "tp1": 102.0,
         "tp2": 108.0,
         "tp3": 115.0,
-        "tp_hit": 1,           # TP1 уже взят, стоп в БУ = 100.0
+        "tp_hit": 1,
         "remaining": 0.55,
         "realized_pct": 0.9,
         "size_usdt": 250.0,
@@ -86,16 +86,11 @@ def test_tracker_no_intrabar_trailing_lookahead():
         "opened_at": opened_dt,
         "last_check_ms": base_ms,
     }
-    trade["sl"] = 100.0
 
-    # Строим 1m свечи с ATR ≈ 0.5; последняя закрытая свеча стартует от lo=100.2 (выше текущего sl=100.0!)
-    # и мощно закрывается вверх на cl=105.0 -> новый трейл = 105.0 - 1.5*0.5 = 104.25 (> lo=100.2).
-    # Раньше из-за пересчёта sl ДО проверки _hit_sl сделка ошибочно закрывалась по TRAIL на растущей свече!
     kl = []
     for k in range(30):
         ts = base_ms - (30 - k) * 60_000
         kl.append([ts, 100.0, 100.5, 100.0, 100.2, 1000.0])
-    # Новая закрытая свеча импульса вверх:
     impulse_ts = base_ms + 60_000
     kl.append([impulse_ts, 100.3, 105.2, 100.2, 105.0, 5000.0])
 
@@ -104,7 +99,6 @@ def test_tracker_no_intrabar_trailing_lookahead():
     tg = DummyTG()
     cfg = merge_cfg({"use_trailing": True, "trail_atr_mult": 1.5, "early_time_exit_hours": 0})
 
-    # Мокаем текущее время чуть позже закрытия импульсной свечи
     orig_time = tracker.time.time
     tracker.time.time = lambda: (impulse_ts + 65_000) / 1000.0
     try:
@@ -114,7 +108,6 @@ def test_tracker_no_intrabar_trailing_lookahead():
 
     assert trade["status"] == "open", "Импульсная свеча в сторону позиции не должна выбивать собственный трейлинг!"
     assert len(db.closed_updates) == 0
-    # При этом стоп должен подтянуться вверх от закрытия свечи для защиты на следующих барах
     assert len(db.state_updates) == 1
     updated_sl = db.state_updates[0][1][0]
     assert updated_sl > 103.0
@@ -133,14 +126,16 @@ def test_fast_vs_exact_backtest_equivalence():
 
 
 def test_no_lookahead_leakage():
-    """Изменение будущих свечей после шага T не должно менять ни один сигнал, открытый до шага T."""
-    ds1 = generate_calibrated_dataset(days=16, n_symbols=10, seed=123)
+    """Изменение будущих свечей после шага T не должно менять ни один сигнал, открытый и закрытый до T."""
+    from datetime import datetime, timezone
+
+    ds1 = generate_calibrated_dataset(days=20, n_symbols=10, seed=123)
     ds2 = copy.deepcopy(ds1)
 
-    cutoff_bar = 900  # середина истории
+    cutoff_bar = 1000
     cutoff_ts = ds1["symbols"][0]["klines"][cutoff_bar][0]
+    cutoff_iso = datetime.fromtimestamp(cutoff_ts / 1000.0, tz=timezone.utc).isoformat()
 
-    # Радикально искажаем будущее после cutoff_bar во втором датасете
     for sym_d in ds2["symbols"]:
         for i in range(cutoff_bar + 1, len(sym_d["klines"])):
             sym_d["klines"][i][1] *= 3.0
@@ -152,20 +147,90 @@ def test_no_lookahead_leakage():
     r1 = run_backtest(ds1, BEST_VAR4_PARAMS, include_details=True)
     r2 = run_backtest(ds2, BEST_VAR4_PARAMS, include_details=True)
 
-    # Все сделки, открытые строго до cutoff_ts (и при отсутствии блокировки max_open из-за изменённых закрытий после cutoff),
-    # вплоть до первого пересечения с cutoff_ts обязаны иметь идентичные точки входа!
     pre_cutoff_entries_1 = [
         (t["symbol"], t["side"], t["entry"], t["opened_at"])
         for t in r1["trades"]
-        if t["opened_at"] < "2026-11-28T00:00:00+00:00" and (t["closed_at"] or "") < "2026-11-28T00:00:00+00:00"
+        if t["opened_at"] < cutoff_iso and (t["closed_at"] or "") < cutoff_iso
     ]
     pre_cutoff_entries_2 = [
         (t["symbol"], t["side"], t["entry"], t["opened_at"])
         for t in r2["trades"]
-        if t["opened_at"] < "2026-11-28T00:00:00+00:00" and (t["closed_at"] or "") < "2026-11-28T00:00:00+00:00"
+        if t["opened_at"] < cutoff_iso and (t["closed_at"] or "") < cutoff_iso
     ]
     assert cutoff_ts > 0
     assert pre_cutoff_entries_1 == pre_cutoff_entries_2
+
+
+def test_walk_forward_splits_purged_and_disjoint():
+    """Проверяет отсутствие пересечений между Search Train, Purged Walk-Forward OOS фолдами и Holdout."""
+    sp = _build_strict_three_way_splits(5760, wf_folds=4, holdout_ratio=0.20)
+
+    # Search Train завершает симуляцию строго до старта первого WF OOS фолда
+    assert sp["search_entry_end"] < sp["search_sim_end"] <= sp["wf_start"]
+    assert sp["search_sim_end"] - sp["search_entry_end"] >= sp["embargo_bars"]
+
+    # Все WF OOS фолды идут строго последовательно без перекрытия входов и заканчиваются до Holdout
+    prev_end = sp["wf_start"]
+    for fd in sp["folds"]:
+        assert fd["train_entry_end"] + sp["embargo_bars"] <= fd["oos_start"]
+        assert fd["train_sim_end"] <= fd["oos_start"]
+        assert fd["oos_start"] >= prev_end
+        assert fd["oos_entry_end"] > fd["oos_start"]
+        assert fd["oos_sim_end"] <= sp["holdout_start"]
+        prev_end = fd["oos_entry_end"]
+
+    assert sp["dev_entry_end"] + sp["embargo_bars"] <= sp["holdout_start"]
+
+
+def test_holdout_strictly_isolated_from_parameter_selection():
+    """
+    Математическое доказательство отсутствия утечки данных (Zero Holdout Leakage):
+    Радикальное искажение последних 20% истории (Holdout) НЕ ДОЛЖНО ни на бит менять выбранные
+    оптимизатором параметры `optimal['params']`, т.к. ни поиск, ни финальное ранжирование
+    не имеют доступа к Holdout и не ранжируют кандидатов по `full`!
+    """
+    ds_clean = generate_calibrated_dataset(days=28, n_symbols=12, seed=55)
+    pre_clean = PreindexedDataset(ds_clean)
+    sp = _build_strict_three_way_splits(len(pre_clean.timeline), wf_folds=3, holdout_ratio=0.20)
+    holdout_ts = pre_clean.timeline[sp["holdout_start"]]
+
+    ds_corrupted = copy.deepcopy(ds_clean)
+    for sym_d in ds_corrupted["symbols"]:
+        for i, kl in enumerate(sym_d["klines"]):
+            if kl[0] >= holdout_ts:
+                kl[1] *= 0.25
+                kl[2] *= 0.35
+                kl[3] *= 0.15
+                kl[4] *= 0.20
+                sym_d["funding"][i] = 0.42
+                sym_d["oi"][i] *= 2.5
+
+    tuner_a = AutoTuner(ds_clean, min_trades=16, wf_folds=3, seed=42, log=lambda *_: None)
+    tuner_b = AutoTuner(ds_corrupted, min_trades=16, wf_folds=3, seed=42, log=lambda *_: None)
+
+    rep_a = tuner_a.optimize(trials=50)
+    rep_b = tuner_b.optimize(trials=50)
+
+    assert rep_a["optimal"]["params"] == rep_b["optimal"]["params"], (
+        "Выбор параметров изменился при мутации Holdout — обнаружена утечка данных!"
+    )
+    assert rep_a["optimal"]["wf_oos"] == rep_b["optimal"]["wf_oos"]
+    # При этом сам Holdout-результат обязан честно отразить искажение на последних 20%
+    assert rep_a["optimal"]["holdout"] != rep_b["optimal"]["holdout"]
+
+
+def test_slippage_reduces_net_pnl_realistically():
+    """Увеличение рыночного проскальзывания должно монотонно снижать средний и суммарный PnL."""
+    ds = generate_calibrated_dataset(days=20, n_symbols=12, seed=42)
+    pre = PreindexedDataset(ds)
+
+    r_zero = run_backtest(pre, {**BEST_VAR4_PARAMS, "slippage_pct": 0.0}, include_details=False)["summary"]
+    r_mid = run_backtest(pre, {**BEST_VAR4_PARAMS, "slippage_pct": 0.08}, include_details=False)["summary"]
+    r_high = run_backtest(pre, {**BEST_VAR4_PARAMS, "slippage_pct": 0.25}, include_details=False)["summary"]
+
+    assert r_zero["trades"] > 10
+    assert r_zero["avg_pnl_usdt"] > r_mid["avg_pnl_usdt"] > r_high["avg_pnl_usdt"]
+    assert r_zero["total_pnl_usdt"] > r_mid["total_pnl_usdt"] > r_high["total_pnl_usdt"]
 
 
 def test_universe_filtering_excludes_blacklist_and_illiquid():
@@ -178,47 +243,56 @@ def test_universe_filtering_excludes_blacklist_and_illiquid():
 
 
 def test_sanitize_params_invariants():
-    """Проверяет соблюдение всех ограничений параметров при любых входных данных."""
+    """Проверяет соблюдение всех ограничений безопасности и точную посадку BEST_VAR4_PARAMS на сетку."""
+    assert sanitize_params(BEST_VAR4_PARAMS) == BEST_VAR4_PARAMS
+
     dirty = {
         "allow_long": False,
         "allow_short": False,
-        "min_sl_pct": 5.0,
+        "sl_atr_buffer": 0.1,      # опасно узкий буфер -> должен подняться >= 0.5
+        "min_sl_pct": 1.2,         # опасно узкий стоп -> должен подняться >= 2.4%
         "max_sl_pct": 4.0,
         "tp1_r": 2.2,
         "tp2_r": 1.6,
         "tp3_r": 2.0,
         "tp1_share": 60,
         "tp2_share": 45,
-        "early_time_exit_hours": 0,
-        "early_time_min_r": 0.7,
+        "early_time_exit_hours": 3,
+        "early_time_min_r": 0.9,
     }
     clean = sanitize_params(dirty)
     assert clean["allow_long"] or clean["allow_short"]
+    assert clean["sl_atr_buffer"] >= 0.5
+    assert clean["min_sl_pct"] >= 2.4
     assert clean["max_sl_pct"] > clean["min_sl_pct"]
     assert clean["tp1_r"] < clean["tp2_r"] < clean["tp3_r"]
-    assert clean["tp1_share"] + clean["tp2_share"] <= 90
-    assert clean["early_time_min_r"] == 0.0
+    assert clean["tp1_share"] + clean["tp2_share"] <= 85
+    assert clean["early_time_exit_hours"] >= 4
+    assert clean["early_time_min_r"] <= 0.4
+
+    disabled_tc = sanitize_params({"early_time_exit_hours": 0, "early_time_min_r": 0.4})
+    assert disabled_tc["early_time_exit_hours"] == 0
+    assert disabled_tc["early_time_min_r"] == 0.0
 
 
-def test_autotuner_improves_average_pnl():
-    """Модуль автонастройки должен находить параметры со средним PnL не ниже базовой конфигурации."""
-    ds = generate_calibrated_dataset(days=25, n_symbols=14, seed=42)
-    tuner = AutoTuner(ds, metric="avg_pnl_usdt", min_trades=15, seed=42, log=lambda *_: None)
-    report = tuner.optimize(trials=60)
+def test_autotuner_walk_forward_out_of_sample():
+    """Walk-Forward автонастройка должна находить параметры с положительным WF OOS и без переобучения."""
+    ds = generate_calibrated_dataset(days=36, n_symbols=16, seed=42)
+    tuner = AutoTuner(ds, metric="avg_pnl_usdt", min_trades=20, wf_folds=3, seed=42, log=lambda *_: None)
+    report = tuner.optimize(trials=70)
 
-    opt_avg = report["optimal"]["full"]["avg_pnl_usdt"]
-    var4_avg = report["presets"]["best_var4"]["full"]["avg_pnl_usdt"]
-    v1_avg = report["presets"]["v1_initial"]["full"]["avg_pnl_usdt"]
+    opt_wf = report["optimal"]["wf_oos"]
+    var4_wf = report["presets"]["best_var4"]["wf_oos"]
 
-    assert report["optimal"]["full"]["trades"] >= 15
-    assert opt_avg >= var4_avg
-    assert opt_avg >= v1_avg
-    assert len(report["sensitivity"]) > 0
+    assert opt_wf["trades"] >= tuner.min_oos_trades
+    assert opt_wf["avg_pnl_usdt"] >= var4_wf["avg_pnl_usdt"]
+    assert report["optimal"]["changed_params_count"] <= 12
+    assert len(report["optimal"]["walk_forward_folds"]) == 3
 
 
 def test_python_and_ts_defaults_in_sync():
     """Проверяет синхронность DEFAULTS между bot/config.py и src/lib/settings-def.ts."""
-    ts_path = os.path.join( os.path.dirname(BOT_DIR), "src", "lib", "settings-def.ts")
+    ts_path = os.path.join(os.path.dirname(BOT_DIR), "src", "lib", "settings-def.ts")
     ts_text = open(ts_path, encoding="utf-8").read()
     m = re.search(r"export const DEFAULTS = \{([^}]+)\};", ts_text, re.S)
     assert m is not None

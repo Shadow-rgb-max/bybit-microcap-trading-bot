@@ -38,11 +38,14 @@ export async function POST(req: Request) {
     ? String(body.metric)
     : "avg_pnl_usdt";
 
-  const days = Math.max(7, Math.min(90, Math.round(Number(body.days) || 45)));
+  const days = Math.max(14, Math.min(120, Math.round(Number(body.days) || 60)));
   const symbols = Math.max(4, Math.min(40, Math.round(Number(body.symbols) || 24)));
-  const trials = Math.max(40, Math.min(800, Math.round(Number(body.trials) || 250)));
-  const minTrades = Math.max(5, Math.min(200, Math.round(Number(body.minTrades) || 35)));
+  const trials = Math.max(40, Math.min(800, Math.round(Number(body.trials) || 260)));
+  const minTrades = Math.max(8, Math.min(250, Math.round(Number(body.minTrades) || 45)));
   const maxDd = Math.max(5, Math.min(60, Number(body.maxDd) || 25));
+  const wfFolds = Math.max(2, Math.min(6, Math.round(Number(body.wfFolds) || 4)));
+  const holdoutRatio = Math.max(0.15, Math.min(0.3, Number(body.holdoutRatio) || 0.2));
+  const slippagePct = Math.max(0, Math.min(0.5, Number.isFinite(Number(body.slippagePct)) ? Number(body.slippagePct) : 0.08));
   const withRobustness = Boolean(body.withRobustness ?? false);
   const applyDb = Boolean(body.applyDb ?? false);
 
@@ -65,6 +68,12 @@ export async function POST(req: Request) {
     String(minTrades),
     "--max-dd",
     String(maxDd),
+    "--wf-folds",
+    String(wfFolds),
+    "--holdout-ratio",
+    String(holdoutRatio),
+    "--slippage-pct",
+    String(slippagePct),
     "--out",
     outPath,
   ];
@@ -74,8 +83,8 @@ export async function POST(req: Request) {
   try {
     await execFileAsync("python3", args, {
       cwd: botDir,
-      timeout: 180_000,
-      maxBuffer: 10 * 1024 * 1024,
+      timeout: 240_000,
+      maxBuffer: 12 * 1024 * 1024,
       env: process.env,
     });
     const report = await readSavedReport();
