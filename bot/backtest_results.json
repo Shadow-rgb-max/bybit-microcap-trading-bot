@@ -771,6 +771,12 @@
         "drawdown_pct": 0.0
       },
       {
+        "step": 11,
+        "ts": 1793894400000,
+        "equity": 1049.55,
+        "drawdown_pct": 1.02
+      },
+      {
         "step": 12,
         "ts": 1791612900000,
         "equity": 1013.15,
@@ -2305,7 +2311,7 @@
         "closed_at": "2026-10-08T08:30:00+00:00"
       },
       {
-        "symbol": "RAREUSDT",
+        "symbol": "PEAQUSDT",
         "side": "LONG",
         "score": 100.0,
         "entry": 0.137312,
@@ -2413,7 +2419,25 @@
         "closed_at": "2026-10-11T13:00:00+00:00"
       },
       {
-        "symbol": "KAITOUSDT",
+        "symbol": "PEAQUSDT",
+        "side": "LONG",
+        "score": 62.7,
+        "entry": 0.031122,
+        "sl_initial": 0.030472,
+        "exit_price": 0.03169,
+        "size_usdt": 478.84,
+        "leverage": 1.0,
+        "tp_hit": 0,
+        "close_reason": "TIMEOUT",
+        "pnl_pct": 1.72,
+        "pnl_usdt": 8.21,
+        "r_mult": 0.82,
+        "hold_hours": 10.0,
+        "opened_at": "2026-11-01T01:45:00+00:00",
+        "closed_at": "2026-11-01T11:45:00+00:00"
+      },
+      {
+        "symbol": "EULUSDT",
         "side": "SHORT",
         "score": 72.6,
         "entry": 0.154051,
