@@ -132,24 +132,36 @@ def handle_command(cmd, cfg):
         pool.refresh("bybit")
         heartbeat("running", "прокси обновлены")
     elif cmd == "autotune":
-        heartbeat("scanning", "идёт автонастройка параметров (бэктест)…")
-        db.log("info", "Запущена автонастройка оптимальных параметров (макс. средний PnL)")
+        heartbeat("scanning", "идёт честная Walk-Forward автонастройка параметров…")
+        db.log("info", "Запущена Purged Walk-Forward автонастройка параметров (с закрытым Holdout)")
         from autotune import run_autotune_pipeline
         rep = run_autotune_pipeline(
             source="auto",
-            days=30,
-            max_symbols=20,
+            days=60,
+            max_symbols=24,
             trials=240,
-            min_trades=25,
+            min_trades=40,
+            wf_folds=4,
             with_robustness=False,
             apply_db=True,
             bybit=bybit,
             cfg=cfg,
             log=lambda m: db.log("info", m),
         )
-        s = rep["optimal"]["full"]
-        msg = f"автонастройка ок: ср. PnL {s['avg_pnl_usdt']:+.2f}$ ({s['trades']} сд., WR {s['winrate']:.1f}%)"
-        db.log("info", f"Автонастройка завершена и применена: {msg}")
+        wf_s = rep["optimal"]["wf_oos"]
+        ho_s = rep["optimal"]["holdout"]
+        if rep.get("applied_to_db"):
+            msg = (
+                f"WF-автонастройка применена: WF OOS {wf_s['avg_pnl_usdt']:+.2f}$ ({wf_s['trades']} сд.), "
+                f"Holdout {ho_s['avg_pnl_usdt']:+.2f}$ ({ho_s['trades']} сд.)"
+            )
+            db.log("info", msg)
+        else:
+            msg = (
+                f"WF-автонастройка отклонена защитой от подгонки (WF {wf_s['avg_pnl_usdt']:+.2f}$, "
+                f"Holdout {ho_s['avg_pnl_usdt']:+.2f}$) — оставлены текущие настройки"
+            )
+            db.log("warn", msg)
         heartbeat("running", msg)
 
 
