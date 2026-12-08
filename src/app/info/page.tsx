@@ -254,6 +254,36 @@ export default async function InfoPage() {
         )}
       </Card>
 
+      <Card title="Влияние рыночных режимов на результаты (отображаются на Главной)">
+        <div className="space-y-3 text-sm leading-relaxed text-slate-300">
+          <p>
+            Серия бэктестов на 480 днях истории (8 независимых рыночных окон × 30 микрокапов, 1 893 сделки) подтвердила, что{" "}
+            <b className="text-slate-100">рыночный режим статистически значимо меняет матожидание, Win Rate и частоту срывов стопа</b>:
+          </p>
+          <ul className="list-disc space-y-1.5 pl-5">
+            <li>
+              <b className="text-emerald-300">Здоровая ротация · Рабочий рынок:</b> оптимальная среда стратегии — WR{" "}
+              <code className={code}>67–69%</code>, средний PnL <code className={code}>+$5.2..+$5.5</code>, PF <code className={code}>3.0–3.2</code>, стопы{" "}
+              <code className={code}>~19%</code>.
+            </li>
+            <li>
+              <b className="text-sky-300">Холодный рынок · Мало плеча (&lt; 8% пережатых монет):</b> сигналов заметно меньше, но редкие точечные перекосы
+              отрабатывают чисто (WR <code className={code}>~68%</code>). Искусственно снижать <code className={code}>min_score</code> нельзя.
+            </li>
+            <li>
+              <b className="text-amber-300">Боковой распил · Вялый импульс:</b> слабый приток OI (&lt; 8.5%) и малое растяжение цены за 4ч снижают WR до{" "}
+              <code className={code}>58–61%</code>, а средний PnL на <code className={code}>30–40%</code> за счёт роста выходов по <code className={code}>TIME_CUT</code>.
+            </li>
+            <li>
+              <b className="text-rose-300">Фаза сквизов · Высокая турбулентность:</b> резкие прострелы и охота за стопами снижают WR до{" "}
+              <code className={code}>56–62%</code>, уменьшают средний PnL в <code className={code}>1.6–2.3×</code> (а у старых пресетов <code>v1</code> /{" "}
+              <code>best_var4</code> уводят результат в минус до <code>-$1.16/сд.</code>) и повышают долю <code className={code}>SL</code> до{" "}
+              <code className={code}>26–27%</code>. В этой фазе рекомендуется не завышать риск и проверять плотность стакана.
+            </li>
+          </ul>
+        </div>
+      </Card>
+
       <Card title="Правила работы с ботом и регламент честной автонастройки">
         <div className="space-y-4 text-sm leading-relaxed text-slate-300">
           <div>

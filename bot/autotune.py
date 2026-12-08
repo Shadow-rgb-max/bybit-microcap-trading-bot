@@ -35,6 +35,7 @@ from datetime import datetime, timezone
 from backtest import DEFAULT_SLIPPAGE_PCT, PreindexedDataset, merge_cfg, run_backtest, summarize_trades
 from config import DEFAULTS
 from market_data import generate_calibrated_dataset, get_dataset
+from regime import summarize_trades_by_regime
 from strategy import clamp
 
 # Безопасное пространство параметров (все значения BEST_VAR4_PARAMS лежат точно на узлах сетки;
@@ -1145,6 +1146,7 @@ class AutoTuner:
                 "by_side": best_locked["full"]["by_side"],
                 "by_reason": best_locked["full"]["by_reason"],
                 "by_score": best_locked["full"]["by_score"],
+                "by_regime": summarize_trades_by_regime(self.pre, best_locked["full"]["trades"], exec_cfg_best),
                 "equity_curve": best_locked["full"]["equity_curve"],
                 "wf_oos_curve": best_wf_full["wf_oos_curve"],
                 "trades": best_locked["full"]["trades"],

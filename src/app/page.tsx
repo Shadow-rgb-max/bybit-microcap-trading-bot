@@ -1,11 +1,12 @@
-import { desc, eq, sql } from "drizzle-orm";
+import { desc, eq } from "drizzle-orm";
 import { db } from "@/db";
 import { botLogs, screener, trades } from "@/db/schema";
 import AutoRefresh from "@/components/AutoRefresh";
 import BotControls from "@/components/BotControls";
 import { Card, Empty, PageHeader, ScoreBar, SideBadge, Stat, StateBadge, td, th } from "@/components/ui";
 import { ago, fmtDate, fmtMoney, fmtPct, fmtPrice, pnlColor } from "@/lib/format";
-import { botOnline, getBotState, getSettings, safeQuery } from "@/lib/queries";
+import { computeMarketRegimes, type RegimeTone } from "@/lib/market-regime";
+import { botOnline, getBotState, getSettings, safeQuery, summarizeAllTimeTrades } from "@/lib/queries";
 
 export const dynamic = "force-dynamic";
 
@@ -18,43 +19,76 @@ const STATUS_LABEL: Record<string, string> = {
   offline: "не запущен",
 };
 
+const TONE_BADGE: Record<RegimeTone, string> = {
+  emerald: "border-emerald-500/35 bg-emerald-500/10 text-emerald-300",
+  sky: "border-sky-500/35 bg-sky-500/10 text-sky-300",
+  amber: "border-amber-500/35 bg-amber-500/10 text-amber-300",
+  rose: "border-rose-500/35 bg-rose-500/10 text-rose-300",
+};
+
+const TONE_DOT: Record<RegimeTone, string> = {
+  emerald: "bg-emerald-400",
+  sky: "bg-sky-400",
+  amber: "bg-amber-400",
+  rose: "bg-rose-400",
+};
+
+const TONE_TEXT: Record<RegimeTone, string> = {
+  emerald: "text-emerald-300",
+  sky: "text-sky-300",
+  amber: "text-amber-300",
+  rose: "text-rose-300",
+};
+
 export default async function HomePage() {
   const [state, cfg] = await Promise.all([getBotState(), getSettings()]);
   const online = botOnline(state);
 
-  const open = await safeQuery(() => db.select().from(trades).where(eq(trades.status, "open")).orderBy(desc(trades.openedAt)), []);
-  const recent = await safeQuery(() => db.select().from(trades).orderBy(desc(trades.openedAt)).limit(8), []);
-  const top = await safeQuery(() => db.select().from(screener).orderBy(desc(screener.score)).limit(6), []);
-  const logs = await safeQuery(() => db.select().from(botLogs).orderBy(desc(botLogs.id)).limit(10), []);
-  const priceRows = await safeQuery(() => db.select({ s: screener.symbol, p: screener.price }).from(screener), []);
-  const prices = new Map(priceRows.map((r) => [r.s, r.p]));
+  const [open, recent, allScreener, logs, allTrades] = await Promise.all([
+    safeQuery(() => db.select().from(trades).where(eq(trades.status, "open")).orderBy(desc(trades.openedAt)), []),
+    safeQuery(() => db.select().from(trades).orderBy(desc(trades.openedAt)).limit(8), []),
+    safeQuery(() => db.select().from(screener).orderBy(desc(screener.score)), []),
+    safeQuery(() => db.select().from(botLogs).orderBy(desc(botLogs.id)).limit(10), []),
+    safeQuery(
+      () =>
+        db
+          .select({
+            status: trades.status,
+            pnlUsdt: trades.pnlUsdt,
+            openedAt: trades.openedAt,
+            closedAt: trades.closedAt,
+          })
+          .from(trades),
+      [],
+    ),
+  ]);
 
-  const dayStart = new Date();
-  dayStart.setHours(dayStart.getHours() - 24);
-  const [agg] = await safeQuery(
-    () =>
-      db
-        .select({
-          total: sql<number>`coalesce(sum(${trades.pnlUsdt}),0)::float`,
-          n: sql<number>`count(*)::int`,
-          wins: sql<number>`count(*) filter (where ${trades.pnlUsdt} > 0)::int`,
-        })
-        .from(trades)
-        .where(eq(trades.status, "closed")),
-    [{ total: 0, n: 0, wins: 0 }],
-  );
-  const [day] = await safeQuery(
-    () =>
-      db
-        .select({ pnl: sql<number>`coalesce(sum(${trades.pnlUsdt}),0)::float`, n: sql<number>`count(*)::int` })
-        .from(trades)
-        .where(sql`${trades.status} = 'closed' and ${trades.closedAt} >= ${dayStart}`),
-    [{ pnl: 0, n: 0 }],
-  );
+  const top = allScreener.slice(0, 6);
+  const prices = new Map(allScreener.map((r) => [r.symbol, r.price]));
+  const regime = computeMarketRegimes(allScreener, cfg);
+
+  const {
+    totalTrades,
+    closedCount,
+    openCount,
+    wins,
+    winrate,
+    totalPnl,
+    avgPnl,
+    medianHoldHours,
+    avgHoldHours,
+    periodDays,
+    tradesPerDay,
+  } = summarizeAllTimeTrades(allTrades, open.length, online);
 
   const status = online ? (state?.status ?? "running") : "offline";
-  const dot = !online ? "bg-slate-600" : state?.status === "error" ? "bg-rose-500" : state?.status === "paused" ? "bg-amber-400" : "bg-emerald-400";
-  const winrate = agg.n ? (agg.wins / agg.n) * 100 : 0;
+  const dot = !online
+    ? "bg-slate-600"
+    : state?.status === "error"
+      ? "bg-rose-500"
+      : state?.status === "paused"
+        ? "bg-amber-400"
+        : "bg-emerald-400";
 
   return (
     <div>
@@ -110,11 +144,80 @@ export default async function HomePage() {
         </div>
       </Card>
 
-      <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <Stat label="Открытых сигналов" value={open.length} sub={`лимит ${cfg.max_open}`} />
-        <Stat label="PnL за 24ч" value={fmtMoney(day.pnl)} tone={pnlColor(day.pnl)} sub={`${day.n} закрыто`} />
-        <Stat label="PnL всего" value={fmtMoney(agg.total)} tone={pnlColor(agg.total)} sub={`депозит $${cfg.deposit_usd}`} />
-        <Stat label="Винрейт" value={agg.n ? `${winrate.toFixed(0)}%` : "—"} sub={`${agg.n} закрытых сделок`} />
+      <Card
+        className="mb-6"
+        title="Текущие рыночные режимы"
+        right={
+          regime ? (
+            <span className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-medium ${TONE_BADGE[regime.overallTone]}`}>
+              <span className={`h-2 w-2 rounded-full ${TONE_DOT[regime.overallTone]}`} />
+              {regime.overallLabel}
+            </span>
+          ) : (
+            <span className="text-xs text-slate-500">нет данных скана</span>
+          )
+        }
+      >
+        {!regime ? (
+          <div className="rounded-lg border border-dashed border-slate-800 px-4 py-4 text-sm text-slate-400">
+            Ожидание первого скана вселенной микрокапов — после запуска бота (или загрузки демо-данных в «Настройки → Данные») здесь
+            автоматически отобразятся текущие рыночные режимы.
+          </div>
+        ) : (
+          <div className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-800 bg-slate-950/60 px-3.5 py-2.5 text-xs">
+              <span className="text-slate-300">{regime.advice}</span>
+              <span className="font-mono text-slate-400">{regime.backtestRef}</span>
+            </div>
+
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { title: "Волатильность и тени", dim: regime.volatility },
+                { title: "Широта рынка 24ч", dim: regime.breadth },
+                { title: "Перегрев плеча (Funding)", dim: regime.crowding },
+                { title: "Фаза Open Interest", dim: regime.oiPhase },
+              ].map(({ title, dim }) => (
+                <div key={title} className="rounded-lg border border-slate-800/90 bg-slate-950/50 p-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] uppercase tracking-wide text-slate-500">{title}</span>
+                    <span className={`h-2 w-2 shrink-0 rounded-full ${TONE_DOT[dim.tone]}`} />
+                  </div>
+                  <div className={`mt-1 text-sm font-semibold ${TONE_TEXT[dim.tone]}`}>{dim.label}</div>
+                  <div className="mt-1 text-xs text-slate-400">{dim.sub}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </Card>
+
+      <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <Stat
+          label="Сделок"
+          value={totalTrades}
+          sub={`${closedCount} закрыто · ${openCount} открыто`}
+        />
+        <Stat
+          label="Win Rate"
+          value={winrate !== null ? `${Number.isInteger(Number(winrate.toFixed(1))) ? winrate.toFixed(0) : winrate.toFixed(1)}%` : "—"}
+          sub={closedCount > 0 ? `${wins} в плюс из ${closedCount}` : "за весь период"}
+        />
+        <Stat
+          label="Средний PnL"
+          value={avgPnl !== null ? fmtMoney(avgPnl) : "—"}
+          tone={avgPnl !== null ? pnlColor(avgPnl) : undefined}
+          sub={closedCount > 0 ? `всего ${fmtMoney(totalPnl)}` : `депозит $${cfg.deposit_usd}`}
+        />
+        <Stat
+          label="В сделке"
+          value={medianHoldHours !== null ? `${medianHoldHours.toFixed(1)} ч` : "—"}
+          sub={avgHoldHours !== null ? `медиана · ср. ${avgHoldHours.toFixed(1)} ч` : "медиана"}
+        />
+        <Stat
+          label="Сделок в день"
+          value={tradesPerDay !== null ? tradesPerDay.toFixed(1) : "—"}
+          sub={periodDays !== null ? `за ${periodDays >= 10 ? Math.round(periodDays) : periodDays.toFixed(1)} дн. (весь период)` : "за весь период"}
+        />
       </div>
 
       <div className="grid gap-6 lg:grid-cols-2">
